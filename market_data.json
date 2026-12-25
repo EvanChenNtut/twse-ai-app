@@ -1,16 +1,26 @@
 {
-  "updatedAt": "2026/12/24 22:14",
-  "todayDate": "2026-12-24",
-  "targetDate": "2026-12-25",
+  "updatedAt": "2026/12/25 22:11",
+  "todayDate": "2026-12-25",
+  "targetDate": "2026-12-28",
   "foreignNetBillion": 253.0,
   "usTechPct": {
-    "IXIC": 1.14,
-    "SOX": 1.75,
-    "TSM": 0.8
+    "IXIC": 0.63,
+    "SOX": -0.9,
+    "TSM": -0.5
   },
   "news": [
     {
       "id": "news-0",
+      "source": "Yahoo股市",
+      "category": "即時新聞",
+      "time": "今日更新",
+      "title": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩",
+      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQd2JIaF9WdGhfYWhQZjI3UnBHSE8zT2dOMUlEU1JsLWllOVJBTi00TG9tdEtITW5HUl9yMDB0RG1FQnpmSFFMdVFJRk1YMHNGWF9GT1pHc3BRTk5oRkNZZ0lGWVV5dTdvWE01emNIdG14Vnd1ZTFkc0hjblZYTWQtQUdXZ3V0X3N4dENsZEtTVExZOGVzbFhFbHl6TGNweEJnYi1KVFJ0ZmYtVU54aERtel9WeF93ZFg4YVdBNFZNY2RZbGExVWNSbTJjY0lWaHprUU14ZGd6ejYtbGk3Qjh1WEljbVdmVTJyWjVSUzNtY1EwZzVndm9BaXlYdG9QbXVPQnRLc1B4N1Vod1ZIYlpKTW9YWERpX1l2c2RrTzJxWElmXzJyRTA2NFhSbTlBbEJ6WU1QSnRJb2FqREFlTWc3ZVdQYjJCWlVQOEF4Z3h5dExVTTVwYlQ2NEJoMVpQRGd4aGdJNEt1dnJwU1VHQWxWTkVnQ3RZU2s4d2JMR180NEdQU0trX045WVktYnJyTHBoWE9QdVhVTlhRalgtQzBTV0diODV2V3VXYmgwSmdBX1l5c1lkZHJjaVV3eUdQWHYyWVE?oc=5",
+      "sentiment": "bull",
+      "impact": 4
+    },
+    {
+      "id": "news-1",
       "source": "永豐金證券",
       "category": "即時新聞",
       "time": "今日更新",
@@ -20,77 +30,57 @@
       "impact": 0
     },
     {
-      "id": "news-1",
-      "source": "Yahoo股市",
+      "id": "news-2",
+      "source": "工商時報",
       "category": "即時新聞",
       "time": "今日更新",
-      "title": "台股明年上看5.5萬點！杜金龍卻準備出場 曝「這3檔」才是留股名單",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQdDJ2a0M2MlBXRlFwUXlCT0xIZXRET0FFeU1VNGhWWE44MmRTV1FNTEFzemxOUEg2UHBLWkp2VGpMSk94Ym44TlZpeno0WUtycFZ6X0REVFJZdFJWbm40d3VyLU83bG1jUFkzSGk4WTNvekFCeDhlUGNQbDE5bEowSzdiRjlsZXNhbTM1ZFNvWFo5MW9VUVR1c3FyUXZYcU9zeFh3dHpvVE5TdU10ZkMtZTJtT2ZTeXZBOHR5NEhlRjR2WVEtR3kzbkhRam5XaVlpeTVRd0x0akpqYjdaUXRyTjFzNHlmMFBaZEFyVUxoNmxVWUNpRGV3Q3lVNjFHWFZoYWk2UmFhT1pYR25iSzQwejVGVjdJSjFDQTZSWEdOQ0ctbU15NVlGejVkMDJlVFd1ZnROa055TWVpbG11T3ozbENNNDBlN1BN?oc=5",
+      "title": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xFZ0dTTGdnYW50cXowQjNMbS1fYlg3TFdUcjlmeFlNNzAySVNuSFpQWkhLTERIQ3FnbTJIQkZnNGU5YnR1akkwTVZlcGNXeUl2NE9kUnJaUlIySjI0?oc=5",
       "sentiment": "neutral",
       "impact": 0
     },
     {
-      "id": "news-2",
-      "source": "中央社 CNA",
-      "category": "即時新聞",
-      "time": "今日更新",
-      "title": "台股反彈外資買超252億元加碼華南金12萬餘張居冠| 證券",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MaHd2TmNZNEJkbWtFbWF3UzR2REtxa2lfNC01TDBOb3gzWHRDeVVGUE8yUzAwZ25zY2s3TjIwNHFIUHktMVoydHRzVlVMSGJ3N25vTEpqQmVmVV8ycEE?oc=5",
-      "sentiment": "bull",
-      "impact": 8
-    },
-    {
       "id": "news-3",
-      "source": "永豐金證券",
+      "source": "自由財經",
       "category": "即時新聞",
       "time": "今日更新",
-      "title": "【1224台股盤後】外資回補強彈逾768點，台股重返38,000大關！明日台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】",
-      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOaklHR0dFZzRrMkhGZUhkYlpXQi1OLUJyN21WN0Z5YkY5dERnR01uNU85UnpJMEJWOF9fdENESnNEbnVReEU4YjU0MmM2SDVCalN6V1A2b2kta210MXZXRjVfbTR2WExyNnd6VWFrRy1rV0ZPRG83ZDdQS0ZaUDZFQTZDNDlucGZsMklUeGxmVVFMd292WUVHVGxqRk9QUHAxM25qYU10bHVJVVg3SmlNcFZPd1ZKMVUxcnFJNUt3SUFWMnBDaXVWZzJxQnpLTnBoTHVUMWFUMkhjcUdpcXFidF9pdFdZVFJvdUNGbk1Id29LMTVKWFc2R3dqTE5YbWFJRnMwMTZ2Y3E3d0lhcm5RazNOaHlyOFExeTh2SFNMWEJNV3k4MXpTX0hlcVpMQ0dQNE5UWkl2azd6eTd0ZFJKN3hyUGxjbXEtTlVYWVduNy1PaU02QWNOSnV4QkRhNXV5YVpVVmtiVHNJSUV5cktFNUlHRGt1NXRNcG1Ddk9GTUFtRlFKM1dSNnludm5VMlN0aWVSUF9KVUdGZ01yQkYxSEpNdDN4Rjg1bG9UTkNLbTE2cTBaNkE1MjYzQTh5YjBwbktxYUVWYzFPaFROb1VVUmUxcW5RQnBBRzFCTjc1WFlOVHEwTmlxeHdzdXJyeHhsTXZacXB0VnBwd2VIaDJKcFkwNFRoREFFRERMUWJEcTZDaWNnQ1B2TkswRTdtVXF6Rk10RFEwVHJuR0FISFJGZzdMOGtuc2VTVVVGQ0M2WFJaMk45Sy1sN0hzZV95Y0JDMWxnbHJhSUEyWDN6NTZFcWhISTg?oc=5",
+      "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5",
       "sentiment": "neutral",
       "impact": 0
     },
     {
       "id": "news-4",
-      "source": "Yahoo股市",
+      "source": "旺得富理財網",
       "category": "即時新聞",
       "time": "今日更新",
-      "title": "台股最大敵人變「自己人」 ！葉育碩點1隱憂別急著追 無奈嘆：大家唯一共識就是沒共識",
-      "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPSWEta2VxN3BTd2xNTTNfLUZTX2ZVSGliNmJnbm5mLU80YUtBd1VXdTEtNTNoaUdxcVNXNTJLMVVnaWtXWmE2LXpDRVFjeDVtZDQydm5mZ0tQN0lDTERvUEFBempPcVBYUWl0VDVESlBJLVM4Y0drbHg4Z0R3bjFYQzZVdjM0RzBQckFEaTU0MVQyamVWdFJqMll5UHFKMlRsSGlQVU0tRjFPbk5iOXBYVEJSa2h6aUhVUjh4RnE0czhhLW50d3hVTGlIN0JMNUtQamk0c2J3UVR5VEtPUmlZa1ZlaWxUY1VUZU5Mb0lNN21YdnYybkNCNzZNc1h6Q3I1bmdmZThSNU9xcElubHliS2NYbUN2SGRFckZMREtUbDRiRS1xYnFIWHEyeU51ckVnZEVJYjJ5SEdXdjZpcTV5T1kwSGtTRmJhc1hZYVhzeFpHOHQwTFFmSVJBVkc3emF4TGpfSlFvSl9qZzdVdTdZV1BUSWNVZ3VXRU0zWEZIT1Q1YXBmem90dmRDcEFoVzFYQk45Y2l5c0JWQQ?oc=5",
+      "title": "台積電明年產能傳早已賣光！專家示警「不敢太樂觀」：2028年恐迎AI新考驗- 上市櫃",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDdko1TmFZWVR1dDVOeUI2aDVrc3RZZVpWR3QtVWRWeWx2eGg0NWdRMUN6b1ROeGxjM053SEprQzFNWndlU0pCMTdBQmhaYW5MbUp1TDlmdVJONHZfZU04VnRMcTR0NXRvMWc?oc=5",
       "sentiment": "neutral",
       "impact": 0
     },
     {
       "id": "news-5",
-      "source": "Yahoo股市",
+      "source": "TechNews 科技新報",
       "category": "即時新聞",
       "time": "今日更新",
-      "title": "【Follow法人】外資送聖誕禮物！狂掃華南金、中信金各逾12萬張 回補台積電近64億元",
-      "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPMUQwLWh6Z2ZFa3lrT0x1LTJQekRNdVZzRVFyb1FtclJsUUtSQ1k1Q1N5NXFLRUVkcUpBbGJRN0w4WTRyWXVldGVCVS1Oa3lONzkxbmFoaU02bXY4aW42enFKQzNJSXhGNVp3QmV1YVZSbXBfSnRMMmNOVEZvbVRZOWdSSklOZzZiNzdPX09qM2h4Nmg1RFlucUJqVmRGbkp6SkxSaDIwZ05IRUR2N3hyb0ZIdlhQRVdIN3VNeE9BTWZQV3lvX3FxaDRWOTRYVHJ6QVZpWnlhM3dYM0syTUp1VDR1SDQyQlNySDB1VnlJcnJFM2pMSktfMkNrV1ZTcnhJRlpxSFhPTkFtWlI2cjhzTnh0NW5ZRC1GMlVCNUprbVFybWJYRlFqUXlTamczdkF6SzdLbU0tVmxFS3lJOEh3S1E1SmZuQ1FTNEE5d0V1SXo3Z253QXltNDlGYkRDYzdpckpiX09vaUNHeXJMV0owQmhEQTVHWkd4WHE1YWgwWTIxbWxjckxZRGpjczhWTXRvcHBwb1ZFRnU2Mi14QXd1Sm13ZG1ObTNESmU5a0dSOXV1QV82SUQ3Y2gxaV9SWnJPUzVkQ3RwTTFoYjZJcjdvZzRGV3BobVNRVlVXRmlTNXlTbzl3TnNVMkYxcUJtV242OXdveVFR?oc=5",
+      "title": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVpck5pcG5NeHlpSTIwUVVoRjJtaXhscDhXTFVlNGZnQmtMUEd3MFVGN3pyZ0Z1dnFtRHI1X05YQmJKdHpQcURlZkVMUWVmQkJWWHdxMTdmdkZrVDBzdHA2VWF2RnVmY0dRTEprcTU3b0NFVzY3REpTVjlXc1BCWEM5MG1YVnJCLUhfdzJXR2VuZw?oc=5",
       "sentiment": "neutral",
       "impact": 0
     },
     {
       "id": "news-6",
-      "source": "永豐金證券",
+      "source": "Yahoo股市",
       "category": "即時新聞",
       "time": "今日更新",
-      "title": "【美股盤前1224】 輝達、博通領漲？費半還能續漲嗎？｜豐雲學堂 2026 年 12 月",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxObnZwOGhEOUkyUmlqbVhCWmxpdWpJQTBMLWkzNl9UMjFoSW9rbUhxN2I0aktuX2JTYmlUbjQ1eTQ4LXplc3dnbmd2SWo4ZkFOWGhIeHphdGVMYVdwcUFJbm0xbzA1Y0YtODB5Q2ZPeU9faURCNVdrNjlDc1dJVDROSURkZlQ4eW51azd5ZHF0QVVxQm56ZV9RLU0xVzFveUp3ZXJfblpxVmp0dEszSGdvRjBjdGxfT2FVcTE0UlRhZmZtTXpDclJ2Snc2cEhQa3NYcUJaZXRCZHVKTy1DRUZIN21ER1JFRUVtZTZQRW4tYWxfaFB6a3RiTTFUSUZFem4zUDZ4OE04anJuX1hRU0dYRUtpYkEwQzNQNDU5NGc1QzU0ZnRzaHpSa3loM1RFbmJtUTBiVzlxZlFhbkxtT3dyLVBvbTZyLWJMMERPT0Fyem9oMkJmYTRsbmZvQ2JGdw?oc=5",
+      "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+      "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
       "sentiment": "neutral",
       "impact": 0
     },
     {
       "id": "news-7",
-      "source": "Yahoo股市",
-      "category": "即時新聞",
-      "time": "今日更新",
-      "title": "0050、台積電太無聊想拚短期翻倍？他手握50萬列5檔ETF求推薦 網狂推這檔：外資瘋狂來回掃",
-      "link": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxOUmlqemRpdGRsRDh2TXRTc2swOVU2NDljZWJkMGlhdjl2MndRYVM1eUlaZVprVkRmcVY2V0RtblY3MmFva1BHQ2JxNE1EeFFmV2NnT3V4YzdJWlFJOVJHVzJISG1iSnRRYUJ3NktlZU9fOXI3YkIxMXppY21zMjNfTXp4RTM5NXgxaU9DMGlNTVNJa05QWWRDdnRHTjFIRzcxMDIxUURXUzZKUlY4dmJIZS1mZkJnOFVYRnZfM0xhOG9maTJUUi1XYVNfc0JKOE8ybWpDLVl6RGgxVUYxOU12MmFidG5JdjlpdWR4ZVpDN2FWdnBFM0hjdUUxRE5uajlhT1BrbEVUVHQ0MnlwMkpGdGFhNmVZZFFQNzE0S1BkV1dsTTFFX0tpMUhxX1RKMzFXcW02ZmE4T2l5bFNzTlFGUnhlUnNtdC0wMUpORjFKM0JBbmJIalMwWm5tb3JUWW9oVk9OTkRHLTZpTGg2dzlOU1ZEb3M4NGlueE8xSjRPWEh1SHdZVEhneWpSc05ZeG0xRlozUjVfVnV0WW91b2FoNzVCM0hFT25qcTNNN0QtMnVUdWx2aURLWE9Tdmx5SEh1bHh4Y2J5eDBWU2EwTVB6bk1qV2FObjBNQUlvemZQLWZLU1RFQU1WTjgzaTdaUC12TTE4bVh1QXpiUQ?oc=5",
-      "sentiment": "neutral",
-      "impact": 0
-    },
-    {
-      "id": "news-8",
       "source": "永豐金證券",
       "category": "即時新聞",
       "time": "今日更新",
@@ -100,14 +90,24 @@
       "impact": 0
     },
     {
+      "id": "news-8",
+      "source": "Yahoo股市",
+      "category": "即時新聞",
+      "time": "今日更新",
+      "title": "外資連5買狂敲逾6400張！「製鞋巨頭」強彈6.67% 明年目標價喊上170元",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOc1NFSjViNGloNjhodm15S2RNSWd5blRrWXdhOVM1ZENNNDVrdFEwY3NFRUhFZjlFNXhXNWttM3V3QmRqdC1LNnBpSGVhSURSZldkdFpudHI5WkdpdkJlSWxCTDl6aE0tMDR4cDdia2FybU9YQ2FpV19NN2M4bTRfQzY3XzFVQndoRkFTa0JQSnFDTmVmLUJ6dUFLTUxueHpmVFZkYm5tRTgtRjlNMTN4c3Vud1FLdHdiSm5ob1pQZnRYaW5zemhNdzZOZUM3ajdrVDZHMmtVM2VHb0tZb3YzZEJ1cDgzQXVFd0ZSaFNSMk9SY3dNY1NBNVpJRFRSVnFoYmpMNEpuYkJJbnE0SE1vMFhxTWNhUUd1N0thZlVRbXllanJhZGhOVHJYNi1XSG0yRjBHNVJrZEpGTEFsUUVlYWtBV05BSWFWQjNQYmNuYm42ekFHUjNjQzZoREVTblJDdk5aVHVhMGxDczJOd3hQLWIzS1g4ZHc?oc=5",
+      "sentiment": "neutral",
+      "impact": 0
+    },
+    {
       "id": "news-9",
       "source": "Yahoo股市",
       "category": "即時新聞",
       "time": "今日更新",
-      "title": "台股漲640點！台積電勁揚45元 資安股「3檔」攻漲停",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPNVkxNWNqRE5YcWU5T1RMWWxDMTdMMVZsU0lJMXRJYmhUSGNmNU5uUnU0VWFHaC1kR3d1bTVHNW5JeEh0NkJmNjNNb1dtX0JlTjcyMnZzeXJ1OXBBSUszUm1yV1pWOEpJTmgwRFZuUDlZNjlpUmREcW9FSHlVRXk3NHY0emZ6cU1jSG4xSzVHRWFrVnRibzVvSFBNS3RDU3FZNVItTzNKY1duWDYtdzQtSS0xLUEyMXJRZTgtRVl0R2pLRXotdUl2dzg4eXJ0eHRuejBmQVExS0M4V2tobHVqb3FNa0ZYZ1YtekpTSy1uXy1RUGMwMW9HVWF1cms2WVlsczk2cFc5dk56T0U5SGItSUR4V0dFUXA0ZldrSmZneHp4X2tBWnF2N0wxbWgxRGxqV1Vvcg?oc=5",
-      "sentiment": "neutral",
-      "impact": 0
+      "title": "全球AI熱潮推升台灣半導體訂單翻倍 外資激辯重複下單風險",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOSUFOUkE3Tk82akpYNnB0bFFHa1FuYk80WnlDb0p2SGZQZEpzUUtjeTNqdUtMTkRZUzduWUhLeDVac3E0TzRZVWRBOGpFNExyRHFtVGw1bWlTckZtaVhuamRnLXJYWU1udkRTWmRpYTE3VGtpT3BHVXhwUzlaTWFoWmVSUE10UDltMENnSFhMOUVMYWE3MlhjcDFVc0VRN3NrTkdKdGktX3NObWhwcFB2ZWNSb0tDcktRSkhSUDk0X2NsZkwySTZWcXJKZ0lXOFNwQk1UaXJqNzdOOF9MMkdXeVVTWVFnek1PWl9LOG1ITVZJT0t2SzZtVU11Q1JwYU5iampuWmlzZ01YSVd0TEotWnFlcUVVbTU2bm9hd2Nfb1JMNVB6UExqamJwY2RmQjl6YTF1YVJMNU9SSDRoT2otcGJHeWNra0NZVjJxdUk4aElDc3I3S3ZYWjUxQU9taGRzQTE5UG5URUMwRVB1YzhBUDczU3h3OTZPY2NvX1Z3djNWUTAtblg4aTQwRQ?oc=5",
+      "sentiment": "bull",
+      "impact": 4
     }
   ],
   "stocks": {
@@ -121,7 +121,7 @@
       "change": "+768.89",
       "changePct": "+2.06%",
       "isUp": true,
-      "baseBullProb": 58,
+      "baseBullProb": 55,
       "mlStatus": "ML 自動訓練完成 (78 日樣本)",
       "learnedWeights": {
         "foreign": 22,
@@ -138,9 +138,9 @@
         },
         {
           "name": "美股科技綜合連動 (那指/費半/TSM)",
-          "score": 64,
+          "score": 49,
           "weight": "25%",
-          "desc": "那指 +1.14% / 費半 +1.75% / TSM ADR +0.80%"
+          "desc": "那指 +0.63% / 費半 -0.90% / TSM ADR -0.50%"
         },
         {
           "name": "網路新聞與社群情緒",
@@ -414,7 +414,7 @@
       "change": "+55.00",
       "changePct": "+2.66%",
       "isUp": true,
-      "baseBullProb": 58,
+      "baseBullProb": 54,
       "mlStatus": "ML 自動訓練完成 (79 日樣本)",
       "learnedWeights": {
         "foreign": 28,
@@ -431,9 +431,9 @@
         },
         {
           "name": "美股科技綜合連動 (那指/費半/TSM)",
-          "score": 64,
+          "score": 49,
           "weight": "27%",
-          "desc": "那指 +1.14% / 費半 +1.75% / TSM ADR +0.80%"
+          "desc": "那指 +0.63% / 費半 -0.90% / TSM ADR -0.50%"
         },
         {
           "name": "網路新聞與社群情緒",
@@ -707,7 +707,7 @@
       "change": "+2.20",
       "changePct": "+2.53%",
       "isUp": true,
-      "baseBullProb": 59,
+      "baseBullProb": 54,
       "mlStatus": "ML 自動訓練完成 (79 日樣本)",
       "learnedWeights": {
         "foreign": 13,
@@ -724,9 +724,9 @@
         },
         {
           "name": "美股科技綜合連動 (那指/費半/TSM)",
-          "score": 64,
+          "score": 49,
           "weight": "43%",
-          "desc": "那指 +1.14% / 費半 +1.75% / TSM ADR +0.80%"
+          "desc": "那指 +0.63% / 費半 -0.90% / TSM ADR -0.50%"
         },
         {
           "name": "網路新聞與社群情緒",
@@ -1000,7 +1000,7 @@
       "change": "+0.39",
       "changePct": "+1.67%",
       "isUp": true,
-      "baseBullProb": 52,
+      "baseBullProb": 41,
       "mlStatus": "ML 自動訓練完成 (79 日樣本)",
       "learnedWeights": {
         "foreign": 17,
@@ -1011,15 +1011,15 @@
       "factors": [
         {
           "name": "外資與法人資金動能",
-          "score": 70,
+          "score": 60,
           "weight": "17%",
-          "desc": "美股科技資金連動（綜合美股動能 +1.29%）"
+          "desc": "美股科技資金連動（綜合美股動能 -0.13%）"
         },
         {
           "name": "美股科技綜合連動 (那指/費半/TSM)",
-          "score": 64,
+          "score": 49,
           "weight": "46%",
-          "desc": "那指 +1.14% / 費半 +1.75% / TSM ADR +0.80%"
+          "desc": "那指 +0.63% / 費半 -0.90% / TSM ADR -0.50%"
         },
         {
           "name": "網路新聞與社群情緒",
@@ -1293,7 +1293,7 @@
       "change": "+1.16",
       "changePct": "+5.20%",
       "isUp": true,
-      "baseBullProb": 59,
+      "baseBullProb": 53,
       "mlStatus": "ML 自動訓練完成 (79 日樣本)",
       "learnedWeights": {
         "foreign": 11,
@@ -1310,9 +1310,9 @@
         },
         {
           "name": "美股科技綜合連動 (那指/費半/TSM)",
-          "score": 64,
+          "score": 49,
           "weight": "40%",
-          "desc": "那指 +1.14% / 費半 +1.75% / TSM ADR +0.80%"
+          "desc": "那指 +0.63% / 費半 -0.90% / TSM ADR -0.50%"
         },
         {
           "name": "網路新聞與社群情緒",
@@ -1586,7 +1586,7 @@
       "change": "-0.31",
       "changePct": "-2.65%",
       "isUp": false,
-      "baseBullProb": 46,
+      "baseBullProb": 49,
       "mlStatus": "ML 自動訓練完成 (79 日樣本)",
       "learnedWeights": {
         "foreign": 20,
@@ -1603,9 +1603,9 @@
         },
         {
           "name": "美股科技綜合連動 (那指/費半/TSM)",
-          "score": 36,
+          "score": 51,
           "weight": "24%",
-          "desc": "反向美股連動：那指 +1.14% / 費半 +1.75% / TSM ADR +0.80%"
+          "desc": "反向美股連動：那指 +0.63% / 費半 -0.90% / TSM ADR -0.50%"
         },
         {
           "name": "網路新聞與社群情緒",
@@ -1937,6 +1937,17 @@
           60,
           41
         ]
+      },
+      "2026-12-28": {
+        "predDir": "漲",
+        "pred": "漲 55%",
+        "predPct": "+0.17%",
+        "features": [
+          80,
+          49,
+          60,
+          41
+        ]
       }
     },
     "2330": {
@@ -2002,6 +2013,17 @@
         "features": [
           80,
           64,
+          60,
+          46
+        ]
+      },
+      "2026-12-28": {
+        "predDir": "漲",
+        "pred": "漲 54%",
+        "predPct": "+0.19%",
+        "features": [
+          80,
+          49,
           60,
           46
         ]
@@ -2073,6 +2095,17 @@
           60,
           40
         ]
+      },
+      "2026-12-28": {
+        "predDir": "漲",
+        "pred": "漲 54%",
+        "predPct": "+0.14%",
+        "features": [
+          80,
+          49,
+          60,
+          40
+        ]
       }
     },
     "00662": {
@@ -2138,6 +2171,17 @@
         "features": [
           70,
           64,
+          60,
+          66
+        ]
+      },
+      "2026-12-28": {
+        "predDir": "跌",
+        "pred": "跌 59%",
+        "predPct": "-0.38%",
+        "features": [
+          60,
+          49,
           60,
           66
         ]
@@ -2209,6 +2253,17 @@
           60,
           30
         ]
+      },
+      "2026-12-28": {
+        "predDir": "漲",
+        "pred": "漲 53%",
+        "predPct": "+0.22%",
+        "features": [
+          80,
+          49,
+          60,
+          30
+        ]
       }
     },
     "00632R": {
@@ -2274,6 +2329,17 @@
         "features": [
           20,
           36,
+          40,
+          54
+        ]
+      },
+      "2026-12-28": {
+        "predDir": "跌",
+        "pred": "跌 51%",
+        "predPct": "-0.04%",
+        "features": [
+          20,
+          51,
           40,
           54
         ]
